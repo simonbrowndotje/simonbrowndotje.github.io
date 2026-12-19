@@ -13,8 +13,8 @@ const ads = [
     // },
     {
         img: 'book.png',
-        href: 'https://www.oreilly.com/library/view/the-c4-model/9798341660113/',
-        expiry: new Date('2026-12-31'),
+        href: 'https://c4model.com/book',
+        expiry: new Date('2027-12-31'),
         targets: [ 'c4model', 'structurizr' ]
     },
     // {
@@ -31,20 +31,20 @@ const ads = [
     // },
     {
         img: 'goto-cph.png',
-        href: 'https://gotocph.com/2026/masterclasses/583/2-days-software-architecture-for-developers',
-        expiry: new Date('2026-09-27'),
+        href: 'https://gotocph.com/2027/masterclasses/615/1-day-visualising-software-architecture-with-the-c4-model',
+        expiry: new Date('2027-10-04'),
         targets: [ 'structurizr', 'c4model', 'simonbrown' ]
     },
     {
         img: 'sa4d-workshop.png',
         href: 'https://simonbrown.je/workshops',
-        expiry: new Date('2026-12-31'),
+        expiry: new Date('2027-12-31'),
         targets: [ 'structurizr', 'c4model', 'simonbrown' ]
     },
     {
         img: 'c4-workshop.png',
         href: 'https://simonbrown.je/workshops',
-        expiry: new Date('2026-12-31'),
+        expiry: new Date('2027-12-31'),
         targets: [ 'structurizr', 'c4model', 'simonbrown' ]
     }
 ];
